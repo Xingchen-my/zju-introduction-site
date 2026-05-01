@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="620" viewBox="0 0 900 620" role="img" aria-label="校园风光占位图">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#eaf5ff"/>
+      <stop offset="1" stop-color="#ffffff"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="620" fill="url(#sky)"/>
+  <circle cx="720" cy="120" r="58" fill="#f5b942"/>
+  <rect x="100" y="280" width="700" height="180" rx="14" fill="#005bac" opacity="0.82"/>
+  <rect x="160" y="340" width="110" height="120" fill="#ffffff" opacity="0.64"/>
+  <rect x="325" y="340" width="110" height="120" fill="#ffffff" opacity="0.64"/>
+  <rect x="490" y="340" width="110" height="120" fill="#ffffff" opacity="0.64"/>
+  <path d="M0 520 C200 480 300 560 490 520 C640 490 760 500 900 450 L900 620 L0 620 Z" fill="#06345f"/>
+  <text x="450" y="565" text-anchor="middle" font-family="Microsoft YaHei, Arial" font-size="42" font-weight="700" fill="#ffffff">校园风光</text>
+</svg>

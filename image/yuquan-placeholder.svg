@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="620" viewBox="0 0 900 620" role="img" aria-label="玉泉校区占位图">
+  <rect width="900" height="620" fill="#f7fbff"/>
+  <path d="M0 450 C220 330 420 520 900 360 L900 620 L0 620 Z" fill="#005bac" opacity="0.72"/>
+  <path d="M260 620 L420 210 L560 620 Z" fill="#06345f"/>
+  <path d="M425 620 L520 260 L690 620 Z" fill="#f5b942" opacity="0.82"/>
+  <text x="450" y="105" text-anchor="middle" font-family="Microsoft YaHei, Arial" font-size="42" font-weight="700" fill="#06345f">玉泉校区</text>
+</svg>
